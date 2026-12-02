@@ -4,7 +4,9 @@ Practical Windows administration scripts with usage notes and reproducible check
 
 ## Start here
 
-Clone or download this repository and open PowerShell in the repository root on Windows. This example checks only localhost; it needs no domain or external tools and does not modify the system.
+Clone or download this repository, then open PowerShell in the repository root on Windows.
+
+For a quick first run, check whether your own computer responds to a ping. This test only checks localhost and doesn’t change system settings.
 
 ```powershell
 .\Network\Test-ComputerAvailability.ps1 -ComputerName 127.0.0.1 -Count 2
